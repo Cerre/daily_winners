@@ -18,7 +18,7 @@ A FastAPI REST service that calculates the top 3 daily stock winners based on pe
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone git@github.com:Cerre/daily_winners.git
 cd daily_winners
 
 # Install dependencies
@@ -51,6 +51,14 @@ make run-with FILE=path/to/data.csv CACHE=true DEBUG=true HOST=0.0.0.0 PORT=8080
 - **GET /winners** - Returns the top 3 daily winners
 - **GET /health** - Health check endpoint
 - **GET /docs** - Interactive API documentation
+
+### Testing the API
+
+Once the server is running, you can test it:
+
+```bash
+curl http://127.0.0.1:8000/winners
+```
 
 ### Example Response
 
