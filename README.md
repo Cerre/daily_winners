@@ -41,9 +41,6 @@ make run-debug
 
 # Both caching and debug
 make run-cached-debug
-
-# Custom configuration
-make run-with FILE=path/to/data.csv CACHE=true DEBUG=true HOST=0.0.0.0 PORT=8080
 ```
 
 ### API Endpoints
